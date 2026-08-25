@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC008_Verify_All_Products_and_product_detail_page</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>44c024fa-367c-4644-8496-9a39fd647372</testCaseGuid>
+</TestCaseEntity>

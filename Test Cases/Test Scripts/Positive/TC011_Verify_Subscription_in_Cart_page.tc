@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC011_Verify_Subscription_in_Cart_page</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dc3ccf58-42f2-498d-91d3-7d6dface93da</testCaseGuid>
+</TestCaseEntity>
